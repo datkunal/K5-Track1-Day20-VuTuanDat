@@ -19,9 +19,21 @@
 
 **Câu hỏi Snoop và câu trả lời** (ảnh chụp): ![](./img/snoop-1.png)
 
-*[Đạt tự chụp khi dùng thử app ở bước 1.3, lưu vào `work/img/snoop-1.png`.]*
+*Đạt tự chụp khi dùng thử app (04/12). Đạt làm câu 1/12 phần Ôn tập, chọn A (sai), rồi hỏi Snoop "tại sao là lỗi hành vi".*
 
-Câu trả lời đó có giúp bạn hiểu không, vì sao: *[Đạt tự viết.]*
+Câu trả lời đó có giúp bạn hiểu không, vì sao (Đạt viết): **"Trả lời giúp tôi hiểu hơn vì có 1 câu tự hỏi lại làm tôi tự ngẫm lại bài."**
+
+**Đối chiếu lần dùng thử này với data** (Claude ghi, Đạt duyệt):
+
+- **Dấu vết:** câu hỏi này sẽ thành 1 dòng trong `05_tutor_chat`, `kieu = question`. `dang_lam_bai` có giá trị vì đang ở câu ôn tập. Đây là tin **tự gõ**, khác với tin do nút "Vì sao mình chọn sai câu này?" sinh ra.
+- **Màn hình hiện rõ "Chưa đúng, đáp án là C", nhưng data không có cột đúng/sai.** Như vậy thông tin gần "hiểu bài" nhất có trên giao diện mà không vào log. Đây là điều tracking còn thiếu ở Chặng 4.
+- **Câu trả lời kết thúc bằng một câu hỏi ngược** ("Giờ bạn thử tự hỏi: dashboard xanh thì che mất loại lỗi nào?"). Chính câu này làm Đạt ngẫm lại bài. Điều này khớp với insight ở Chặng 4: chiều sâu đến từ lúc người học bị hỏi ngược. Log chỉ ghi được câu hỏi ngược đó nếu người học trả lời.
+- **Tính năng trên app mà data không có:**
+  - Bộ câu "Ôn tập" có lời giải và nút "Hỏi Snoop" gắn với đúng câu đang làm (khung "Đang hỏi về câu hỏi nhanh: …").
+  - Bộ đếm chuỗi ngày học (biểu tượng 🔥 ở thanh trên).
+  - Dòng ghi chú "Câu trả lời được grounding theo nội dung buổi học".
+
+  Bản xuất data (30/11) không có sự kiện nào cho các tính năng này.
 
 ## Core Action Card (Bước 2)
 
