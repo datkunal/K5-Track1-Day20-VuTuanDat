@@ -1,4 +1,5 @@
 {
+ "dup_rows_04_dropped": 78,
  "N1_excluded_accounts": {
   "A_chon": 32,
   "B_bo_het_khong_ghi": 79,
@@ -66,7 +67,7 @@
   "B_ended_event_rate": 0.4008,
   "C_sum_no_dedupe90_pairs": 2090,
   "C_sum_no_dedupe90_rate": 0.4237,
-  "per_open_event_unit_denominator": 9662,
+  "per_open_event_unit_denominator": 9661,
   "per_open_event_ended_rate": 0.2303,
   "ended_but_union_lt_90": 97,
   "ended_but_union_lt_50": 61,
@@ -208,7 +209,7 @@
    "9": 1549,
    "23": 734,
    "22": 699,
-   "14": 673,
+   "14": 672,
    "8": 629
   },
   "median_learning_days_per_user": 2.0,

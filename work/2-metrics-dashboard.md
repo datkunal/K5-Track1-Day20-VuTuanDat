@@ -104,17 +104,103 @@ Những trường hợp lệch và vì sao: …
 
 ## Đối chiếu với AI (Bước 4)
 
-*[Chờ chạy: hỏi một AI khác, không biết các luật ở trên, cùng data.]*
+**Cách hỏi:**
+
+- Một agent Claude **mới**, model Claude Opus 5.5, chạy qua API không dùng dữ liệu để huấn luyện.
+- Agent chỉ được đọc thư mục `data/`. Không được xem `work/`, `docs/`, các luật, kết quả hay nhãn của bài.
+- Agent chỉ nhận hai câu hỏi của đề, và được dặn tự quyết cách tính.
+- Câu trả lời dán nguyên văn. Chỉ một chỗ khác: phần "CÁCH TÍNH" vốn là một khối chung cho cả hai câu, ở đây được tách ra đặt dưới từng câu, chữ giữ nguyên.
 
 **Câu hỏi 1:** "Bao nhiêu % người học xem hết video?"
-- Câu trả lời của AI (dán nguyên):
-- Số của chúng tôi: **41,2%** cặp người × video đã mở (2.032/4.933). Tính theo người: **33,2%** người học hoạt động (196/590) có xem hết ≥1 video.
-- Khác ở đâu, vì sao, bên nào đúng hơn theo tiêu chí nào:
+
+Câu trả lời của AI (dán nguyên):
+
+```text
+=== CÂU 1 ===
+Câu hỏi này có ít nhất ba cách hiểu, và mỗi cách cho một con số khác nhau. Con số tôi đề xuất dùng là:
+
+**Khoảng 1/3: trong 591 người đã mở ít nhất một video, 197 người (33%) xem hết ít nhất một video.** "Xem hết" nghĩa là thực sự phát tới ít nhất 90% độ dài video. Đoạn tua qua không được tính.
+
+Các cách đọc khác:
+- **Tính trên tổng số tài khoản thì chỉ khoảng 9%** (197/2.110). Lý do là chỉ 591/2.110 tài khoản (28%) từng mở video.
+- **Tính theo lượt thì khoảng 41%.** Có 4.982 lần một người mở một video, trong đó 2.033 lần xem hết. Nếu chỉ tính những lần đã bấm phát thì là 69%. Nhưng con số này bị vài người xem rất nhiều kéo lên: một người xem hết 86 video, trong khi người học ở mức giữa (trung vị) xem hết 0 video.
+- **Xem hết mọi video đã bắt đầu thì rất ít.** Trong 424 người có bấm phát, chỉ 8% xem hết tất cả video mình đã bắt đầu. Tính theo mọi video đã mở thì chỉ 0,5%.
+- **Có 167 người mở video nhưng chưa xem giây nào** (591 trừ 424).
+- **Chênh lệch theo nhóm lớp khá lớn.** Nhóm AI20K Level 3-4 có 38% người xem hết ít nhất một video. Nhóm 3A và 3B chỉ 14–17%.
+
+Cần lưu ý: log video chỉ bắt đầu từ 06/10, trong khi tài khoản có từ 10/09. Phần xem video của nhóm 3A/3B trong tháng 9 không có trong log, nên tỷ lệ của hai nhóm này có thể đang bị đánh giá thấp. Ngoài ra 6 video không có độ dài, tôi lấy điểm xa nhất có người từng xem tới để thay.
+
+=== CÁCH TÍNH (phần câu 1) ===
+Chung: bỏ 5 tài khoản nhóm dev trong 01_learners.csv (cột nhom_lop), còn 2.110 tài khoản. "Người học có hoạt động" là người có ít nhất một dòng trong bất kỳ file log nào từ 02 đến 08 (683 người).
+Câu 1: dùng 04_video_events.csv (đã bỏ 78 dòng trùng hoàn toàn) và 03_videos.csv.
+- Với mỗi cặp người học và video (ma_hv, video), gộp các đoạn trong cột cac_doan_da_xem (dạng "a-b", cách nhau bằng ";"). Lấy hợp các đoạn rồi tính tổng số giây đã thực sự phát.
+- Chia số giây đó cho do_dai_giay. Với 6 video thiếu độ dài, dùng điểm kết thúc lớn nhất từng xem được.
+- Cặp nào đạt ≥ 0,9 thì tính là "xem hết". Kiểm tra chéo với sự kiện su_kien = video_ended: 39,5% cặp so với 40,3%, gần như khớp.
+- Con số chính = số người có ít nhất một video xem hết / số người có dòng trong file 04 = 197/591.
+- Các con số phụ: cùng tử số chia cho 2.110 tài khoản. Theo lượt: số cặp xem hết / tổng số cặp = 2.033/4.982, hoặc / số cặp có giây xem > 0 = 2.945 cặp.
+```
+
+- **Số của chúng tôi:** **41,2%** cặp người × video đã mở (2.032/4.933). Tính theo người: **33,2%** người học hoạt động (196/590) có xem hết ≥ 1 video.
+- **Khác ở đâu, vì sao:**
+  - **Số gần như trùng.** Theo người: AI 33% (197/591), chúng tôi 33,2% (196/590). Theo cặp: AI 41% (2.033/4.982), chúng tôi 41,2% (2.032/4.933). AI tự chọn đúng cách khó nhất là gộp đoạn trùng, ngưỡng 90%.
+  - **Lệch nhỏ đến từ 3 lựa chọn.**
+    - (1) **Lọc:** AI chỉ bỏ `dev`. Chúng tôi bỏ thêm 6 tài khoản "(không ghi)" tạo lẻ, trong đó có tài khoản mở tới 54 dòng video.
+    - (2) **6 video không có độ dài:** AI lấy điểm xa nhất từng có người xem làm độ dài. Chúng tôi bỏ 31 cặp đó, vì lấy điểm xa nhất làm độ dài thì ai xem tới đó cũng thành xem hết 100%.
+    - (3) **Mẫu số theo người:** AI chia cho người có dòng trong file 04. Chúng tôi chia cho người học hoạt động ở mọi file trong cùng khoảng thời gian. Hai tập trùng kích cỡ một cách tình cờ.
+  - **AI bắt được một thứ chúng tôi bỏ sót:** 78 dòng trùng hoàn toàn trong `04` (76 dòng flush, 2 dòng mở). Đã thêm bước bỏ dòng trùng vào `compute.py` và chạy lại. Các số chính không đổi, vì đoạn trùng vốn đã được gộp. Chỉ mẫu số "theo lượt mở" đổi từ 9.662 thành 9.661.
+  - **Chỗ AI hời hợt:**
+    - AI dùng con số "39,5% so với 40,3%, gần như khớp" để xác nhận luật 90% với `video_ended`. Nhưng khớp ở **tổng** không có nghĩa là khớp từng cặp: 97 cặp có `video_ended` mà phát dưới 90%, và 152 cặp ngược lại (N3).
+    - Con số phụ "69% nếu chỉ tính lần đã bấm phát" thực chất là đổi mẫu số. Đây cũng chính là lỗi bản đầu của script chúng tôi.
+- **Bên nào đúng hơn, theo tiêu chí nào:**
+  - Câu hỏi hỏi "% **người học**", nên **cách đọc theo người** của AI sát chữ của câu hỏi hơn thẻ dashboard của chúng tôi (đọc theo cặp). Hai bên ra cùng một số, khoảng 33%.
+  - Chúng tôi giữ thẻ theo cặp vì nó đo **tính năng video**: một bài được mở thì có bao nhiêu phần được xem trọn. Số theo người được báo kèm ở N3.
+  - Riêng cách xử lý video thiếu độ dài, chúng tôi chặt hơn.
 
 **Câu hỏi 2:** "Bao nhiêu % người học dùng trợ giảng AI?"
-- Câu trả lời của AI:
-- Số của chúng tôi: **28,6%** (169/590, tin tự viết). Tính cả bấm nút: 34,8%. Trên mọi tài khoản thật, mọi thời gian: 14,1%.
-- Khác ở đâu, vì sao:
+
+Câu trả lời của AI (dán nguyên):
+
+```text
+=== CÂU 2 ===
+**Khoảng 43% người học có hoạt động đã dùng trợ giảng AI: 297/683 người gửi ít nhất một tin cho AI.**
+
+Các cách đọc khác:
+- **Tính trên tổng 2.110 tài khoản thì là 14%.**
+- **Chỉ tính người hỏi thẳng "Trợ giảng Snoop" thì là 288 người** (42% người có hoạt động). 9 người còn lại chỉ trả lời hoặc nhắc tên các bạn học AI khác.
+- **Trong số người đã xem video, 37% có dùng trợ giảng** (218/591).
+
+"Đã dùng" chưa có nghĩa là "dùng thường xuyên":
+- Người học ở mức giữa chỉ gửi 3 tin.
+- Chỉ 82 người, tức 28% người dùng hay 12% người có hoạt động, dùng trong ít nhất 2 ngày khác nhau.
+- 10% người dùng nhiều nhất gửi 42% tổng số tin.
+- 8 người chỉ gửi những tin rất ngắn (4 ký tự trở xuống), có thể chỉ là bấm thử.
+
+Mức dùng cũng khác nhau theo nhóm lớp và theo thời gian. Nhóm 3A dùng nhiều (78/108 người có hoạt động), chủ yếu trong tháng 9. Nhóm AI20K Level 3-4 là 191/487 người, chủ yếu trong tháng 11. Tháng 10 gần như không có ai dùng (15 người).
+
+Tôi không tính những lần bạn học AI tự lên tiếng (file 06), vì đó là AI chủ động nói chứ người học không dùng. Tôi cũng không tính nhận xét của Snoop trong Sổ hiểu bài. Nếu tính thêm phần này thì chỉ tăng từ 297 lên 300 người.
+
+=== CÁCH TÍNH (phần câu 2) ===
+Câu 2: dùng 05_tutor_chat.csv.
+- Con số chính = số ma_hv khác nhau có ít nhất một dòng trong file (không tính dev) = 297, chia cho 683 người có hoạt động (hoặc cho 2.110 tài khoản).
+- Bản hẹp: chỉ lấy dòng có agent_duoc_goi = "Trợ giảng Snoop", được 288 người.
+- Mức độ dùng lại: đếm số tin và số ngày khác nhau (10 ký tự đầu của thoi_diem_vn) cho mỗi người.
+- Không đưa 06_ai_classmate_messages.csv vào tử số.
+```
+
+- **Số của chúng tôi:** **28,6%** (169/590, tin tự viết, 07/10–30/11). Tính cả tin bấm nút: 34,8% (205/590). Trên mọi tài khoản thật, mọi thời gian: 14,1%.
+- **Khác ở đâu, vì sao** (43% so với 28,6%):
+  1. **Khoảng thời gian, chỗ lệch lớn nhất.**
+     - AI lấy cả 10/09–30/11. Nhưng trong tháng 9 **chỉ có file chat ghi**: `05` từ 16/09, `02` từ 25/09, `04` từ 06/10.
+     - Vì vậy một người học tháng 9 chỉ lọt vào mẫu số "người có hoạt động" nếu họ **đã chat**. Người học tháng 9 mà không chat thì vô hình.
+     - Hệ quả là tỷ lệ "dùng AI" bị thổi lên. Con số "3A: 78/108, chủ yếu tháng 9" mà AI nêu chính là dấu vết của lệch này, nhưng AI đọc nó thành "nhóm 3A dùng nhiều" thay vì một hiện tượng do cách ghi log.
+     - Ở N2, chúng tôi chỉ tính trong 07/10–30/11, khi mọi file chính đều ghi (có 75 người chỉ có tin chat tháng 9).
+  2. **Tin bấm nút và tin chép gợi ý.** AI tính mọi tin là "dùng". Chúng tôi không tính 525 tin bấm nút và 132 tin chép nguyên câu gợi ý slide. Riêng khác biệt này đưa 34,8% xuống 28,6%.
+  3. **Lọc tài khoản:** AI chỉ bỏ `dev`. 6 tài khoản "(không ghi)" tạo lẻ (giống UAT) vẫn được tính.
+  4. **Mẫu số:** AI tính "có hoạt động" bằng mọi file từ 02 đến 08, kể cả `06`. File 06 ghi lời bạn học AI hiện ra với người học, là việc bị động.
+- **Bên nào đúng hơn, theo tiêu chí nào:**
+  - Tiêu chí 1: **tử số và mẫu số phải cùng nhóm người, cùng khoảng thời gian, khi mọi file cùng ghi** (câu 3 của phần tự soi). Theo tiêu chí này, 43% không đứng được, vì tháng 9 chỉ có một nguồn dấu vết.
+  - Tiêu chí 2: **"dùng" phải là một hành động do người học tự chọn**. Theo tiêu chí này, tin bấm nút làm số phình lên.
+  - AI vẫn có điểm tốt: tự nêu nhiều cách đọc (trên tổng tài khoản, chỉ Snoop, độ lặp lại, nhóm 10% gửi 42% số tin) chứ không chỉ đưa một con số. Nhưng AI **không thấy hai ngã rẽ quan trọng nhất**: lệch thời gian giữa các file, và tin do nút sinh ra.
 
 ## Dashboard (Bước 5)
 

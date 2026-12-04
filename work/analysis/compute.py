@@ -31,6 +31,7 @@ SEED = 20
 # ============================ ĐỌC ============================
 L = R("01_learners"); S = R("02_app_sessions"); VID = R("03_videos"); V = R("04_video_events")
 C = R("05_tutor_chat"); M = R("06_ai_classmate_messages"); NE = R("07_notebook_entries"); NV = R("08_notebook_events")
+_n04 = len(V); V = V.drop_duplicates().reset_index(drop=True)   # 78 dòng trùng hoàn toàn (76 flush, 2 opened) — AI đối chiếu bắt được
 for d, col in [(S, "thoi_diem_vn"), (V, "thoi_diem_vn"), (C, "thoi_diem_vn"), (M, "thoi_diem_vn"), (NV, "thoi_diem_vn"), (NE, "tao_luc_vn")]:
     d["ts"] = pd.to_datetime(d[col]); d["date"] = d["ts"].dt.normalize()
 L["tao"] = L.ngay_tao_tai_khoan.str[:10]
@@ -43,6 +44,7 @@ SUGG = set(_norm(x) for x in C.cau_hoc_vien_viet.fillna("").str.extract(
 C["chep_goi_y"] = ~C.nut_that & C.cau_hoc_vien_viet.map(lambda t: _norm(t) in SUGG)
 C["bam_nut"] = C.nut_that | C.chep_goi_y
 res = {}
+res["dup_rows_04_dropped"] = _n04 - len(V)
 
 # ============================ N1 · LỌC TÀI KHOẢN ============================
 is_dev = L.nhom_lop.eq("dev"); is_coach = L.nhom_lop.eq("labcoach-k3"); is_blank = L.nhom_lop.str.contains("không ghi")
