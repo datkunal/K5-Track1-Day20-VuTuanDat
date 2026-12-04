@@ -21,9 +21,9 @@
 
 *Đạt tự chụp khi dùng thử app (04/12). Đạt làm câu 1/12 phần Ôn tập, chọn A (sai), rồi hỏi Snoop "tại sao là lỗi hành vi".*
 
-Câu trả lời đó có giúp bạn hiểu không, vì sao (Đạt viết): **"Trả lời giúp tôi hiểu hơn vì có 1 câu tự hỏi lại làm tôi tự ngẫm lại bài."**
+Câu trả lời đó có giúp bạn hiểu không, vì sao: **"Trả lời giúp tôi hiểu hơn vì có 1 câu tự hỏi lại làm tôi tự ngẫm lại bài."**
 
-**Đối chiếu lần dùng thử này với data** (Claude ghi, Đạt duyệt):
+**Đối chiếu lần dùng thử này với data:**
 
 - **Dấu vết:** câu hỏi này sẽ thành 1 dòng trong `05_tutor_chat`, `kieu = question`. `dang_lam_bai` có giá trị vì đang ở câu ôn tập. Đây là tin **tự gõ**, khác với tin do nút "Vì sao mình chọn sai câu này?" sinh ra.
 - **Màn hình hiện rõ "Chưa đúng, đáp án là C", nhưng data không có cột đúng/sai.** Như vậy thông tin gần "hiểu bài" nhất có trên giao diện mà không vào log. Đây là điều tracking còn thiếu ở Chặng 4.
