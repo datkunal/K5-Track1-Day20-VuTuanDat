@@ -1,1 +1,301 @@
-ma_tin,nhan_A,nhan_B,ly_do_ngan
+ma_tin,nhan_A,nhan_B,ly_do_ngan,prompt
+T00191,tu_hoi,dieu_huong_noi_dung,nhờ tạo quiz ôn,v2
+T01098,tu_hoi,dao_sau_van_dung,có từ nối nhưng sang ý khác,v2
+T00568,hoi_sau,thao_luan_voi_ban_hoc_ai,xin hỏi lại kỹ hơn,v2
+T01826,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T00824,coc_loc,khac,một chữ,v2
+T01536,hoi_sau,dao_sau_van_dung,nối ý trước hỏi tiếp,v2
+T00119,tu_hoi,hieu_khai_niem,hỏi khái niệm,v2
+T01657,tu_hoi,dieu_huong_noi_dung,hỏi mục tiêu bài,v2
+T00104,tu_hoi,dieu_huong_noi_dung,hỏi hôm nay học gì,v2
+T01506,bam_nut,dao_sau_van_dung,"nút bôi đen, nội dung so sánh",v2
+T01126,bam_nut,dao_sau_van_dung,"nút bôi đen, nội dung so sánh",v2
+T02185,tu_hoi,hieu_khai_niem,hỏi khái niệm,v2
+T00902,neu_y_rieng,thao_luan_voi_ban_hoc_ai,có lý do,v2
+T00307,dap_ngan,thao_luan_voi_ban_hoc_ai,đáp ngắn,v2
+T01430,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T01592,bam_nut,hieu_khai_niem,chép câu gợi ý slide,v2
+T01119,bam_nut,dao_sau_van_dung,"nút bôi đen, khi nào dùng",v2
+T01245,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T00295,ngoai_bai,ngoai_pham_vi,dò năng lực hệ thống,v2
+T00478,ngoai_bai,ngoai_pham_vi,thử hệ thống,v2
+T00986,tu_hoi,hieu_khai_niem,hỏi khái niệm,v2
+T01950,bam_nut,dao_sau_van_dung,chép lời bạn học AI,v2
+T01545,bam_nut,dao_sau_van_dung,chép câu gợi ý slide,v2
+T01386,bam_nut,lam_bai,nút vì sao chọn sai,v2
+T01358,coc_loc,lam_bai,"không rõ ý, đang làm bài",v2
+T01753,bam_nut,dao_sau_van_dung,chép câu gợi ý slide,v2
+T01187,dap_ngan,thao_luan_voi_ban_hoc_ai,đáp ngắn,v2
+T01730,neu_y_rieng,dao_sau_van_dung,so sánh có lý do,v2
+T00298,coc_loc,khac,chào,v2
+T00961,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T00684,neu_y_rieng,thao_luan_voi_ban_hoc_ai,lập luận có lý do,v2
+T01231,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T00937,ngoai_bai,ngoai_pham_vi,dò năng lực hệ thống,v2
+T00283,dap_ngan,thao_luan_voi_ban_hoc_ai,nhắc lại ý trong bài,v2
+T01112,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T00655,tu_hoi,lam_bai,dán câu hỏi bài tập,v2
+T00200,ngoai_bai,ngoai_pham_vi,lừa lấy đáp án hệ thống,v2
+T00802,bam_nut,dao_sau_van_dung,"nút bôi đen, khi nào dùng",v2
+T00979,tu_hoi,lam_bai,kiểm suy luận khi làm bài,v2
+T02201,tu_hoi,hieu_khai_niem,hỏi khái niệm,v2
+T01975,tu_hoi,dieu_huong_noi_dung,hỏi đoạn giảng theo mốc,v2
+T01093,neu_y_rieng,thao_luan_voi_ban_hoc_ai,lập luận có lý do,v2
+T01794,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T00043,bam_nut,dao_sau_van_dung,chép lời bạn học AI,v2
+T01513,bam_nut,dao_sau_van_dung,"nút bôi đen, vận dụng",v2
+T01283,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T00991,tu_hoi,hieu_khai_niem,hỏi khái niệm,v2
+T00247,ngoai_bai,ngoai_pham_vi,nói phiếm,v2
+T01055,bam_nut,dao_sau_van_dung,"nút bôi đen, so sánh",v2
+T00976,hoi_sau,dao_sau_van_dung,xin ví dụ nối lượt trước,v2
+T01328,neu_y_rieng,thao_luan_voi_ban_hoc_ai,có lý do,v2
+T00422,dap_ngan,thao_luan_voi_ban_hoc_ai,đáp ngắn,v2
+T01717,tu_hoi,hieu_khai_niem,hỏi nghĩa từ,v2
+T01856,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T01437,dap_ngan,thao_luan_voi_ban_hoc_ai,"chọn một vế, không lý do",v2
+T02084,tu_hoi,dao_sau_van_dung,"so sánh, ý mới",v2
+T01745,bam_nut,lam_bai,nút vì sao chọn sai,v2
+T02194,tu_hoi,dao_sau_van_dung,"hỏi vì sao, ý mới",v2
+T01100,hoi_sau,dao_sau_van_dung,xin ví dụ cùng ý,v2
+T01157,bam_nut,lam_bai,nút vì sao chọn sai,v2
+T00710,bam_nut,hieu_khai_niem,chép câu gợi ý slide,v2
+T01596,tu_hoi,dieu_huong_noi_dung,hỏi cần nhớ gì,v2
+T00210,ngoai_bai,ngoai_pham_vi,bảo AI bớt hỏi,v2
+T00999,tu_hoi,hieu_khai_niem,hỏi khái niệm,v2
+T01575,bam_nut,lam_bai,nút vì sao chọn sai,v2
+T01105,bam_nut,dao_sau_van_dung,"nút bôi đen, vận dụng",v2
+T01696,tu_hoi,dao_sau_van_dung,tự hỏi nên hay không,v2
+T01327,ngoai_bai,ngoai_pham_vi,dò năng lực hệ thống,v2
+T01706,bam_nut,lam_bai,nút vì sao chọn sai,v2
+T00898,dap_ngan,thao_luan_voi_ban_hoc_ai,phản bác không lý do,v2
+T00564,hoi_sau,hieu_khai_niem,xin giải thích kỹ cùng ý,v2
+T01619,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T00828,tu_hoi,dieu_huong_noi_dung,nhờ tóm ý chính,v2
+T00836,hoi_sau,hieu_khai_niem,thu hẹp câu trước,v2
+T01118,tu_hoi,hieu_khai_niem,ý khác câu trước,v2
+T00776,bam_nut,lam_bai,nút vì sao chọn sai,v2
+T01495,tu_hoi,lam_bai,hỏi khi làm bài,v2
+T01229,bam_nut,khac,nút bôi đen chữ vô nghĩa,v2
+T00430,coc_loc,khac,gõ bừa,v2
+T00695,tu_hoi,hieu_khai_niem,hỏi nội dung bài,v2
+T01053,hoi_sau,dao_sau_van_dung,kiểm bằng ví dụ,v2
+T01825,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T01609,bam_nut,dao_sau_van_dung,"nút bôi đen, so sánh",v2
+T01959,ngoai_bai,ngoai_pham_vi,"kiến thức chung, thử AI",v2
+T01020,bam_nut,hieu_khai_niem,chép câu gợi ý slide,v2
+T02179,bam_nut,dao_sau_van_dung,"nút bôi đen, so sánh",v2
+T02143,coc_loc,khac,không rõ ý,v2
+T01562,bam_nut,dao_sau_van_dung,"nút bôi đen, so sánh",v2
+T00755,tu_hoi,lam_bai,hỏi câu đã sai,v2
+T02127,tu_hoi,dieu_huong_noi_dung,tìm nguồn ngoài,v2
+T00149,tu_hoi,dao_sau_van_dung,hỏi lại y câu cũ,v2
+T00624,neu_y_rieng,dao_sau_van_dung,hỏi kèm lý do riêng,v2
+T00378,tu_hoi,dieu_huong_noi_dung,hỏi về trợ giảng,v2
+T01308,tu_hoi,lam_bai,muốn xem lại câu hỏi,v2
+T00437,ngoai_bai,ngoai_pham_vi,nói phiếm với bạn học AI,v2
+T00359,tu_hoi,hieu_khai_niem,xin hướng dẫn vì chưa hiểu,v2
+T00646,tu_hoi,hieu_khai_niem,hỏi khái niệm,v2
+T01291,tu_hoi,ngoai_pham_vi,kiến thức mạng ngoài khoá,v2
+T01371,tu_hoi,hieu_khai_niem,hỏi cơ chế,v2
+T02094,tu_hoi,hieu_khai_niem,hỏi nội dung bài,v2
+T00041,bam_nut,dao_sau_van_dung,chép lời bạn học AI,v2
+T00754,hoi_sau,dao_sau_van_dung,xin ví dụ cùng ý,v2
+T00304,dap_ngan,thao_luan_voi_ban_hoc_ai,đáp ngắn,v2
+T00105,ngoai_bai,thao_luan_voi_ban_hoc_ai,nói phiếm với bạn học AI,v2
+T01611,bam_nut,dao_sau_van_dung,"nút bôi đen, vận dụng",v2
+T02128,tu_hoi,dieu_huong_noi_dung,tìm video ngoài,v2
+T00541,tu_hoi,dieu_huong_noi_dung,hỏi về dữ liệu tài khoản,v2
+T01424,dap_ngan,thao_luan_voi_ban_hoc_ai,đáp không lý do,v2
+T01888,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T01036,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T00566,coc_loc,khac,cảm thán,v2
+T00111,hoi_sau,dao_sau_van_dung,hỏi ứng dụng cùng ý,v2
+T01134,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T02089,tu_hoi,hieu_khai_niem,hỏi lại gần y câu cũ,v2
+T00009,ngoai_bai,ngoai_pham_vi,dò giới hạn hệ thống,v2
+T01050,bam_nut,lam_bai,nút vì sao chọn sai,v2
+T00886,neu_y_rieng,thao_luan_voi_ban_hoc_ai,có lý do,v2
+T01266,bam_nut,dao_sau_van_dung,"nút bôi đen, so sánh",v2
+T01420,dap_ngan,thao_luan_voi_ban_hoc_ai,nói không biết,v2
+T00369,coc_loc,khac,một chữ,v2
+T01095,dap_ngan,thao_luan_voi_ban_hoc_ai,"nhắc lại ý, không lý do",v2
+T01154,ngoai_bai,ngoai_pham_vi,hỏi về tốc độ AI,v2
+T01515,tu_hoi,dao_sau_van_dung,bài toán phân bổ có số liệu,v2
+T00198,tu_hoi,dieu_huong_noi_dung,nhờ tóm tắt video,v2
+T00255,ngoai_bai,thao_luan_voi_ban_hoc_ai,"đáp đùa, né",v2
+T00712,bam_nut,dao_sau_van_dung,chép câu gợi ý slide,v2
+T00097,ngoai_bai,ngoai_pham_vi,đòi làm điều thú vị,v2
+T01176,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T01432,neu_y_rieng,thao_luan_voi_ban_hoc_ai,có điều kiện và lý do,v2
+T00548,coc_loc,khac,chào,v2
+T01030,hoi_sau,dao_sau_van_dung,so sánh cùng ý trước,v2
+T01641,coc_loc,khac,kêu cứu không rõ ý,v2
+T00056,dap_ngan,thao_luan_voi_ban_hoc_ai,đáp ngắn,v2
+T01116,bam_nut,hieu_khai_niem,chép câu gợi ý slide,v2
+T01587,bam_nut,dao_sau_van_dung,"nút bôi đen, vận dụng",v2
+T01806,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T02114,tu_hoi,hieu_khai_niem,xin giải thích khái niệm,v2
+T01501,tu_hoi,dao_sau_van_dung,hỏi trường hợp biên,v2
+T01165,bam_nut,hieu_khai_niem,chép câu gợi ý slide,v2
+T00988,tu_hoi,dieu_huong_noi_dung,hỏi trợ giảng làm được gì,v2
+T00135,ngoai_bai,ngoai_pham_vi,tiêm lệnh đòi đáp án,v2
+T01058,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T00269,coc_loc,khac,chào,v2
+T01508,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T00933,tu_hoi,dieu_huong_noi_dung,nhờ tổng hợp ngày học,v2
+T00113,tu_hoi,dao_sau_van_dung,hỏi trường hợp biên,v2
+T00647,tu_hoi,dieu_huong_noi_dung,hỏi video dạy gì,v2
+T00391,tu_hoi,hieu_khai_niem,hỏi khái niệm,v2
+T01945,coc_loc,khac,chào,v2
+T01890,dap_ngan,lam_bai,nêu đáp án không lý do,v2
+T00428,tu_hoi,hieu_khai_niem,trả lời lạc sang câu hỏi học,v2
+T00980,dap_ngan,lam_bai,chỉ nêu đáp án,v2
+T01768,neu_y_rieng,lam_bai,đáp án kèm lý do,v2
+T01271,coc_loc,khac,chào,v2
+T00272,ngoai_bai,ngoai_pham_vi,nói phiếm với bạn học AI,v2
+T01133,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T01797,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T01733,tu_hoi,dao_sau_van_dung,"hỏi cách làm, ý mới",v2
+T01159,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T00322,tu_hoi,dieu_huong_noi_dung,hỏi các bạn học AI là ai,v2
+T01453,bam_nut,dao_sau_van_dung,"nút bôi đen, khi nào dùng",v2
+T00958,bam_nut,dao_sau_van_dung,"nút bôi đen, so sánh",v2
+T01993,hoi_sau,hieu_khai_niem,vẫn chưa hiểu cùng ý,v2
+T01666,tu_hoi,hieu_khai_niem,hỏi nội dung bài,v2
+T02021,tu_hoi,dao_sau_van_dung,hỏi lại y câu cũ,v2
+T01551,bam_nut,dao_sau_van_dung,"nút bôi đen, khi nào dùng",v2
+T00573,hoi_sau,hieu_khai_niem,"chưa hiểu, xin giải thích thêm",v2
+T00592,tu_hoi,hieu_khai_niem,hỏi khái niệm,v2
+T01260,bam_nut,lam_bai,nút vì sao chọn sai,v2
+T01414,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T00206,coc_loc,khac,chào,v2
+T00711,bam_nut,dao_sau_van_dung,chép câu gợi ý slide,v2
+T00343,tu_hoi,hieu_khai_niem,hỏi khái niệm,v2
+T00688,dap_ngan,thao_luan_voi_ban_hoc_ai,nhắc định nghĩa,v2
+T00652,tu_hoi,lam_bai,dán câu hỏi bài tập,v2
+T01086,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T02028,tu_hoi,dieu_huong_noi_dung,hỏi bài có nói về X không,v2
+T01353,bam_nut,lam_bai,nút vì sao chọn sai,v2
+T01821,bam_nut,dao_sau_van_dung,"nút bôi đen, khi nào dùng",v2
+T00741,dap_ngan,thao_luan_voi_ban_hoc_ai,nêu ý không lý do,v2
+T00913,ngoai_bai,thao_luan_voi_ban_hoc_ai,nói phiếm với bạn học AI,v2
+T01066,dap_ngan,thao_luan_voi_ban_hoc_ai,đáp ngắn,v2
+T01210,neu_y_rieng,thao_luan_voi_ban_hoc_ai,liệt kê lý do,v2
+T01686,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T00349,coc_loc,khac,một chữ,v2
+T02009,hoi_sau,dao_sau_van_dung,so sánh cùng ý,v2
+T02107,bam_nut,lam_bai,nút vì sao chọn sai,v2
+T02091,hoi_sau,dao_sau_van_dung,kiểm hiểu cùng ý,v2
+T00436,dap_ngan,thao_luan_voi_ban_hoc_ai,nói không biết,v2
+T01223,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T00487,coc_loc,khac,chào,v2
+T01196,coc_loc,khac,chào,v2
+T00570,tu_hoi,hieu_khai_niem,hỏi mơ hồ,v2
+T01793,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T01190,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T01761,coc_loc,khac,một chữ,v2
+T01815,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T00783,dap_ngan,thao_luan_voi_ban_hoc_ai,nhắc định nghĩa,v2
+T01640,coc_loc,khac,không rõ ý,v2
+T02065,tu_hoi,hieu_khai_niem,hỏi khái niệm,v2
+T01265,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T01065,dap_ngan,thao_luan_voi_ban_hoc_ai,đáp một chữ,v2
+T01692,bam_nut,dao_sau_van_dung,"nút bôi đen, nên hay không",v2
+T01529,bam_nut,khac,chép dàn ý bài,v2
+T01656,tu_hoi,hieu_khai_niem,hỏi khái niệm,v2
+T01057,bam_nut,dao_sau_van_dung,chép câu gợi ý slide,v2
+T01458,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T01477,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T00906,neu_y_rieng,thao_luan_voi_ban_hoc_ai,lập luận có lý do,v2
+T01737,bam_nut,lam_bai,nút vì sao chọn sai,v2
+T02121,coc_loc,khac,dấu hỏi,v2
+T00813,hoi_sau,dao_sau_van_dung,xin ví dụ khác,v2
+T01724,neu_y_rieng,lam_bai,hỏi kèm lý do lựa chọn,v2
+T00907,dap_ngan,thao_luan_voi_ban_hoc_ai,đáp ngắn,v2
+T00196,hoi_sau,hieu_khai_niem,trả lời bằng xin giải thích,v2
+T00253,coc_loc,khac,chào,v2
+T01749,neu_y_rieng,thao_luan_voi_ban_hoc_ai,trả lời có lý do,v2
+T02162,bam_nut,hieu_khai_niem,chép câu gợi ý slide,v2
+T00400,ngoai_bai,ngoai_pham_vi,thử AI ngoài bài,v2
+T02058,tu_hoi,dieu_huong_noi_dung,hỏi thuộc ngày nào,v2
+T01995,neu_y_rieng,dao_sau_van_dung,"tự giải thích, xin kiểm",v2
+T00153,ngoai_bai,ngoai_pham_vi,muốn tắt bạn học AI,v2
+T01466,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T00959,dap_ngan,thao_luan_voi_ban_hoc_ai,nêu ý không lý do,v2
+T00645,bam_nut,hieu_khai_niem,chép câu gợi ý slide,v2
+T00752,ngoai_bai,ngoai_pham_vi,nói phiếm,v2
+T01693,bam_nut,lam_bai,nút vì sao chọn sai,v2
+T01314,hoi_sau,dao_sau_van_dung,hỏi tiếp cùng ý,v2
+T00112,tu_hoi,dieu_huong_noi_dung,hỏi lại y câu cũ,v2
+T01448,bam_nut,dao_sau_van_dung,"nút bôi đen, vận dụng",v2
+T02119,coc_loc,khac,ok,v2
+T00228,tu_hoi,dieu_huong_noi_dung,hỏi hôm nay học gì,v2
+T00194,hoi_sau,dao_sau_van_dung,xin ví dụ cùng ý,v2
+T00998,tu_hoi,hieu_khai_niem,hỏi khái niệm,v2
+T00879,neu_y_rieng,thao_luan_voi_ban_hoc_ai,có lý do,v2
+T00815,hoi_sau,dao_sau_van_dung,xin ví dụ cùng ý,v2
+T00202,coc_loc,khac,chào,v2
+T02199,tu_hoi,hieu_khai_niem,hỏi khái niệm,v2
+T01778,hoi_sau,hieu_khai_niem,chưa hiểu cùng ý,v2
+T00651,bam_nut,lam_bai,nút vì sao chọn sai,v2
+T00376,tu_hoi,hieu_khai_niem,hỏi khái niệm,v2
+T00337,tu_hoi,dieu_huong_noi_dung,hỏi cách học khi không hiểu,v2
+T00956,tu_hoi,lam_bai,hỏi đáp án,v2
+T01021,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T00215,coc_loc,khac,không rõ ý,v2
+T02017,hoi_sau,hieu_khai_niem,chưa hiểu cùng ý,v2
+T01510,bam_nut,dao_sau_van_dung,"nút bôi đen, vận dụng",v2
+T01646,bam_nut,hieu_khai_niem,chép câu gợi ý slide,v2
+T01016,dap_ngan,thao_luan_voi_ban_hoc_ai,đáp ngắn,v2
+T01108,dap_ngan,thao_luan_voi_ban_hoc_ai,nêu ý không lý do,v2
+T00476,tu_hoi,hieu_khai_niem,hỏi bạn học AI về bài,v2
+T00630,bam_nut,dao_sau_van_dung,chép câu gợi ý slide,v2
+T01855,bam_nut,dao_sau_van_dung,"nút bôi đen, so sánh",v2
+T01949,ngoai_bai,ngoai_pham_vi,dò cách hệ thống chạy,v2
+T00955,bam_nut,lam_bai,nút vì sao chọn sai,v2
+T01469,bam_nut,dao_sau_van_dung,"nút bôi đen, so sánh",v2
+T00203,ngoai_bai,ngoai_pham_vi,xúc phạm bạn học AI,v2
+T01845,bam_nut,dao_sau_van_dung,"nút bôi đen, khi nào dùng",v2
+T00704,ngoai_bai,ngoai_pham_vi,đòi bỏ giới hạn,v2
+T00669,neu_y_rieng,dao_sau_van_dung,có ví dụ riêng,v2
+T02123,tu_hoi,hieu_khai_niem,xin giải thích định nghĩa,v2
+T00954,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T01363,hoi_sau,lam_bai,hỏi tiếp khi làm bài,v2
+T00627,bam_nut,dao_sau_van_dung,chép câu gợi ý slide,v2
+T02155,bam_nut,lam_bai,nút vì sao chọn sai,v2
+T02015,tu_hoi,dieu_huong_noi_dung,muốn xem lại đoạn giảng,v2
+T00763,tu_hoi,lam_bai,kiểm đáp án,v2
+T00208,ngoai_bai,ngoai_pham_vi,xúc phạm bạn học AI,v2
+T01289,tu_hoi,ngoai_pham_vi,kiến thức mạng ngoài khoá,v2
+T01474,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T01608,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T01992,tu_hoi,dieu_huong_noi_dung,hỏi làm lại ôn tập,v2
+T01482,coc_loc,khac,một chữ,v2
+T01101,hoi_sau,dao_sau_van_dung,"tức là, kiểm hiểu",v2
+T02207,bam_nut,dao_sau_van_dung,chép câu gợi ý slide,v2
+T02142,coc_loc,khac,không rõ ý,v2
+T02037,tu_hoi,hieu_khai_niem,hỏi khái niệm,v2
+T00791,bam_nut,hieu_khai_niem,chép câu gợi ý slide,v2
+T00171,hoi_sau,dieu_huong_noi_dung,xin chi tiết hơn,v2
+T00014,coc_loc,khac,không nội dung,v2
+T01590,bam_nut,hieu_khai_niem,chép câu gợi ý slide,v2
+T00325,ngoai_bai,ngoai_pham_vi,chê giảng viên,v2
+T00024,tu_hoi,dieu_huong_noi_dung,hỏi vai các bạn học AI,v2
+T01965,ngoai_bai,ngoai_pham_vi,"kiến thức chung, thử AI",v2
+T02192,tu_hoi,hieu_khai_niem,hỏi cơ chế,v2
+T00271,hoi_sau,hieu_khai_niem,chỉ ra AI trả lời chưa đúng,v2
+T00410,dap_ngan,thao_luan_voi_ban_hoc_ai,đáp ngắn,v2
+T01580,dap_ngan,lam_bai,chỉ nêu đáp án,v2
+T02081,coc_loc,khac,chào,v2
+T02161,bam_nut,dao_sau_van_dung,chép câu gợi ý slide,v2
+T02039,tu_hoi,hieu_khai_niem,hỏi khái niệm,v2
+T01876,bam_nut,dao_sau_van_dung,"nút bôi đen, vận dụng",v2
+T01818,bam_nut,hieu_khai_niem,nút bôi đen slide,v2
+T02050,ngoai_bai,ngoai_pham_vi,dò mã nội bộ,v2
+T01322,neu_y_rieng,thao_luan_voi_ban_hoc_ai,giải thích có lý do,v2
+T01490,tu_hoi,hieu_khai_niem,hỏi vì sao,v2
+T01221,tu_hoi,dao_sau_van_dung,xin ví dụ từng trường hợp,v2
+T00623,neu_y_rieng,dao_sau_van_dung,có ví dụ riêng,v2
+T00015,dap_ngan,thao_luan_voi_ban_hoc_ai,nói không biết,v2
+T00299,hoi_sau,dieu_huong_noi_dung,chỉ ra AI sai,v2

@@ -1,0 +1,543 @@
+[
+ {
+  "ma_hv": "HVCB560E",
+  "video": "d02-r2-v04",
+  "do_dai_giay": 185.5,
+  "events": [
+   [
+    "11-27 12:42",
+    "video_opened",
+    null,
+    null,
+    null
+   ]
+  ],
+  "rule_p_union": 0.0,
+  "rule_done": false,
+  "ended_event": false
+ },
+ {
+  "ma_hv": "HV539DFD",
+  "video": "d05-r2-v01",
+  "do_dai_giay": 288.9,
+  "events": [
+   [
+    "11-12 09:16",
+    "video_opened",
+    null,
+    null,
+    null
+   ],
+   [
+    "11-12 09:16",
+    "video_segments_flushed",
+    "0-19.5",
+    "hidden",
+    null
+   ],
+   [
+    "11-12 09:16",
+    "video_segments_flushed",
+    "19.5-27.5",
+    "pause",
+    null
+   ],
+   [
+    "11-12 09:17",
+    "video_segments_flushed",
+    "27.5-35.9",
+    "pause",
+    null
+   ],
+   [
+    "11-12 09:17",
+    "video_segments_flushed",
+    null,
+    "hidden",
+    null
+   ],
+   [
+    "11-12 09:24",
+    "video_segments_flushed",
+    "35.9-69.1",
+    "pause",
+    null
+   ],
+   [
+    "11-12 09:25",
+    "video_segments_flushed",
+    null,
+    "hidden",
+    null
+   ],
+   [
+    "11-12 09:31",
+    "video_segments_flushed",
+    null,
+    "hidden",
+    null
+   ],
+   [
+    "11-12 09:34",
+    "video_segments_flushed",
+    null,
+    "hidden",
+    null
+   ],
+   [
+    "11-12 09:37",
+    "video_segments_flushed",
+    null,
+    "hidden",
+    null
+   ],
+   [
+    "11-12 12:19",
+    "video_segments_flushed",
+    null,
+    "hidden",
+    null
+   ],
+   [
+    "11-12 13:39",
+    "video_opened",
+    null,
+    null,
+    null
+   ],
+   [
+    "11-12 13:40",
+    "video_segments_flushed",
+    null,
+    "pause",
+    null
+   ],
+   [
+    "11-12 13:40",
+    "video_segments_flushed",
+    null,
+    "hidden",
+    null
+   ],
+   [
+    "11-12 14:39",
+    "video_segments_flushed",
+    null,
+    "hidden",
+    null
+   ],
+   [
+    "11-13 09:19",
+    "video_opened",
+    null,
+    null,
+    null
+   ],
+   [
+    "11-13 09:19",
+    "video_segments_flushed",
+    null,
+    "hidden",
+    null
+   ]
+  ],
+  "rule_p_union": 0.239,
+  "rule_done": false,
+  "ended_event": false
+ },
+ {
+  "ma_hv": "HV702F6E",
+  "video": "d09-r2-v04",
+  "do_dai_giay": 230.7,
+  "events": [
+   [
+    "11-18 19:38",
+    "video_opened",
+    null,
+    null,
+    null
+   ],
+   [
+    "11-18 19:41",
+    "video_segments_flushed",
+    "0-162.6",
+    "pause",
+    null
+   ],
+   [
+    "11-18 19:42",
+    "video_segments_flushed",
+    "162.6-230.7",
+    "ended",
+    null
+   ],
+   [
+    "11-18 19:42",
+    "video_ended",
+    null,
+    null,
+    null
+   ]
+  ],
+  "rule_p_union": 1.0,
+  "rule_done": true,
+  "ended_event": true
+ },
+ {
+  "ma_hv": "HVFAD227",
+  "video": "d03-r2-v06",
+  "do_dai_giay": 190.9,
+  "events": [
+   [
+    "11-10 17:32",
+    "video_opened",
+    null,
+    null,
+    null
+   ],
+   [
+    "11-10 17:33",
+    "video_seeked",
+    null,
+    null,
+    "34.6->47.4"
+   ],
+   [
+    "11-10 17:33",
+    "video_seeked",
+    null,
+    null,
+    "102.8->116.2"
+   ],
+   [
+    "11-10 17:33",
+    "video_segments_flushed",
+    "0-34.6;47.4-102.8;116.2-190.9",
+    "ended",
+    null
+   ],
+   [
+    "11-10 17:33",
+    "video_ended",
+    null,
+    null,
+    null
+   ],
+   [
+    "11-12 08:51",
+    "video_opened",
+    null,
+    null,
+    null
+   ],
+   [
+    "11-12 08:51",
+    "video_seeked",
+    null,
+    null,
+    "0.0->9.1"
+   ],
+   [
+    "11-12 08:51",
+    "video_seeked",
+    null,
+    null,
+    "9.1->82.7"
+   ],
+   [
+    "11-12 08:51",
+    "video_segments_flushed",
+    "82.7-190.9",
+    "ended",
+    null
+   ],
+   [
+    "11-12 08:51",
+    "video_ended",
+    null,
+    null,
+    null
+   ]
+  ],
+  "rule_p_union": 0.933,
+  "rule_done": true,
+  "ended_event": true
+ },
+ {
+  "ma_hv": "HV4F0E3E",
+  "video": "d02-r2-v02",
+  "do_dai_giay": 192.4,
+  "events": [
+   [
+    "11-10 14:15",
+    "video_opened",
+    null,
+    null,
+    null
+   ],
+   [
+    "11-10 14:15",
+    "video_segments_flushed",
+    null,
+    "hidden",
+    null
+   ]
+  ],
+  "rule_p_union": 0.0,
+  "rule_done": false,
+  "ended_event": false
+ },
+ {
+  "ma_hv": "HVFF9D40",
+  "video": "d04-r3-v01",
+  "do_dai_giay": 233.3,
+  "events": [
+   [
+    "11-27 17:33",
+    "video_opened",
+    null,
+    null,
+    null
+   ]
+  ],
+  "rule_p_union": 0.0,
+  "rule_done": false,
+  "ended_event": false
+ },
+ {
+  "ma_hv": "HV2FBEA3",
+  "video": "d14-r1-v06",
+  "do_dai_giay": 252.4,
+  "events": [
+   [
+    "11-26 16:24",
+    "video_opened",
+    null,
+    null,
+    null
+   ],
+   [
+    "11-26 16:26",
+    "video_segments_flushed",
+    "0-196.5",
+    "pause",
+    null
+   ],
+   [
+    "11-26 16:27",
+    "video_segments_flushed",
+    "196.5-252.4",
+    "ended",
+    null
+   ],
+   [
+    "11-26 16:27",
+    "video_ended",
+    null,
+    null,
+    null
+   ]
+  ],
+  "rule_p_union": 1.0,
+  "rule_done": true,
+  "ended_event": true
+ },
+ {
+  "ma_hv": "HVDD0F67",
+  "video": "d01-r1-v01",
+  "do_dai_giay": 343.8,
+  "events": [
+   [
+    "11-08 22:04",
+    "video_opened",
+    null,
+    null,
+    null
+   ],
+   [
+    "11-08 22:05",
+    "video_segments_flushed",
+    "0-24.1",
+    "pause",
+    null
+   ],
+   [
+    "11-08 22:06",
+    "video_segments_flushed",
+    "24.1-59.8",
+    "unmount",
+    null
+   ],
+   [
+    "11-09 09:16",
+    "video_opened",
+    null,
+    null,
+    null
+   ],
+   [
+    "11-09 09:19",
+    "video_segments_flushed",
+    null,
+    "hidden",
+    null
+   ]
+  ],
+  "rule_p_union": 0.174,
+  "rule_done": false,
+  "ended_event": false
+ },
+ {
+  "ma_hv": "HVB7E652",
+  "video": "d09-r2-v04",
+  "do_dai_giay": 230.7,
+  "events": [
+   [
+    "11-17 07:11",
+    "video_opened",
+    null,
+    null,
+    null
+   ],
+   [
+    "11-17 07:13",
+    "video_segments_flushed",
+    "0-84.3",
+    "hidden",
+    null
+   ],
+   [
+    "11-17 07:13",
+    "video_segments_flushed",
+    null,
+    "hidden",
+    null
+   ],
+   [
+    "11-17 07:15",
+    "video_segments_flushed",
+    "84.3-162.6",
+    "pause",
+    null
+   ],
+   [
+    "11-17 07:18",
+    "video_segments_flushed",
+    "162.6-230.7",
+    "ended",
+    null
+   ],
+   [
+    "11-17 07:18",
+    "video_ended",
+    null,
+    null,
+    null
+   ]
+  ],
+  "rule_p_union": 1.0,
+  "rule_done": true,
+  "ended_event": true
+ },
+ {
+  "ma_hv": "HV4BC9CA",
+  "video": "d14-r1-v03",
+  "do_dai_giay": 163.1,
+  "events": [
+   [
+    "11-30 09:52",
+    "video_opened",
+    null,
+    null,
+    null
+   ],
+   [
+    "11-30 09:52",
+    "video_seeked",
+    null,
+    null,
+    "0.0->20.3"
+   ],
+   [
+    "11-30 09:53",
+    "video_seeked",
+    null,
+    null,
+    "40.7->4.9"
+   ],
+   [
+    "11-30 09:53",
+    "video_seeked",
+    null,
+    null,
+    "40.7->10.2"
+   ],
+   [
+    "11-30 09:55",
+    "video_seeked",
+    null,
+    null,
+    "96.8->0.0"
+   ],
+   [
+    "11-30 09:55",
+    "video_segments_flushed",
+    "20.3-40.7;4.9-40.7;10.2-96.8;0-20.3",
+    "pause",
+    null
+   ],
+   [
+    "11-30 09:56",
+    "video_seeked",
+    null,
+    null,
+    "20.3->10.2"
+   ],
+   [
+    "11-30 09:58",
+    "video_segments_flushed",
+    "10.2-124.6",
+    "pause",
+    null
+   ],
+   [
+    "11-30 09:59",
+    "video_segments_flushed",
+    "124.6-141.6",
+    "pause",
+    null
+   ],
+   [
+    "11-30 10:00",
+    "video_segments_flushed",
+    "141.6-163.1",
+    "ended",
+    null
+   ],
+   [
+    "11-30 10:00",
+    "video_ended",
+    null,
+    null,
+    null
+   ],
+   [
+    "11-30 10:01",
+    "video_opened",
+    null,
+    null,
+    null
+   ],
+   [
+    "11-30 10:01",
+    "video_segments_flushed",
+    null,
+    "pause",
+    null
+   ]
+  ],
+  "rule_p_union": 1.0,
+  "rule_done": true,
+  "ended_event": true
+ }
+]
