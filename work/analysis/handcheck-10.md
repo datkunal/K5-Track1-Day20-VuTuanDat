@@ -6,16 +6,16 @@ Chọn ngẫu nhiên bằng `Pd.sample(10, random_state=20)` trong các cặp đ
 
 | # | Mã · video · độ dài | Bạn kết luận: xem hết? | Vì sao |
 |---|---|---|---|
-| 1 | HVCB560E · d02-r2-v04 · 185.5s | | |
-| 2 | HV539DFD · d05-r2-v01 · 288.9s | | |
-| 3 | HV702F6E · d09-r2-v04 · 230.7s | | |
-| 4 | HVFAD227 · d03-r2-v06 · 190.9s | | |
-| 5 | HV4F0E3E · d02-r2-v02 · 192.4s | | |
-| 6 | HVFF9D40 · d04-r3-v01 · 233.3s | | |
-| 7 | HV2FBEA3 · d14-r1-v06 · 252.4s | | |
-| 8 | HVDD0F67 · d01-r1-v01 · 343.8s | | |
-| 9 | HVB7E652 · d09-r2-v04 · 230.7s | | |
-| 10 | HV4BC9CA · d14-r1-v03 · 163.1s | | |
+| 1 | HVCB560E · d02-r2-v04 · 185.5s | không | |
+| 2 | HV539DFD · d05-r2-v01 · 288.9s | không | |
+| 3 | HV702F6E · d09-r2-v04 · 230.7s | có | |
+| 4 | HVFAD227 · d03-r2-v06 · 190.9s | có | |
+| 5 | HV4F0E3E · d02-r2-v02 · 192.4s | không | |
+| 6 | HVFF9D40 · d04-r3-v01 · 233.3s | không | |
+| 7 | HV2FBEA3 · d14-r1-v06 · 252.4s | có | |
+| 8 | HVDD0F67 · d01-r1-v01 · 343.8s | không | |
+| 9 | HVB7E652 · d09-r2-v04 · 230.7s | có | |
+| 10 | HV4BC9CA · d14-r1-v03 · 163.1s | có | |
 
 ## Dấu vết từng cặp
 
@@ -151,4 +151,4 @@ Luật: phần đã phát, gộp đoạn trùng, ≥ 90% độ dài thì là xem
 | 9 | 100.0% | có | có |
 | 10 | 100.0% | có | có |
 
-**Khớp: … / 10** 
+**Khớp: 10 / 10**

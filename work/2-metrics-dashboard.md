@@ -98,9 +98,22 @@ Không lọc thì số tin chat phình **5,7%** (1.729 so với 1.636). 73 trong
 
 10 cặp chọn ngẫu nhiên bằng `Pd.sample(10, random_state=20)`. Toàn bộ dấu vết từng cặp nằm ở [`analysis/handcheck-10.md`](analysis/handcheck-10.md).
 
-Khớp **… / 10**. *[Đạt tự đọc từng cặp, tự kết luận rồi mới so với kết quả luật ở cuối file đó.]*
+Khớp **10 / 10**.
 
-Những trường hợp lệch và vì sao: …
+Những trường hợp lệch và vì sao: **không có cặp nào lệch.** Mẫu 10 cặp chưa đủ để nói luật luôn đúng. Ở mẫu này, 5/10 cặp rơi vào hai cực (0% hoặc 100%), nên dễ phán.
+
+**Ba cặp đáng chú ý:**
+
+- **#4 HVFAD227:**
+  - Lần xem đầu tua qua hai đoạn (34,6→47,4 và 102,8→116,2), chỉ phát 86% mà **vẫn có `video_ended`**.
+  - Lần mở sau tua từ 9,1 tới 82,7 rồi xem tới cuối, lại có `video_ended`.
+  - Gộp cả hai lần thì phần đã phát là 93,3%, nên vẫn là xem hết.
+  - Nếu tính theo từng lần mở và dùng `video_ended`, cả hai lần đều thành "xem hết", dù không lần nào đạt 90%. Đây là ví dụ cho N3.
+- **#10 HV4BC9CA:**
+  - Tua tới tua lui nhiều lần. Các đoạn đã phát cộng thẳng là 336 giây, tức **206%** độ dài video.
+  - Gộp đoạn trùng thì ra 100%.
+  - Đây là ví dụ vì sao phải gộp đoạn trùng.
+- **#2 HV539DFD:** có 10 dòng flush `hidden` mà không có đoạn mới, nghĩa là người học chuyển tab liên tục. Phần đã phát chỉ 23,9%, đúng là không xem hết. Trường hợp này cũng cho thấy số dòng log nhiều không có nghĩa là xem nhiều.
 
 ## Đối chiếu với AI (Bước 4)
 
